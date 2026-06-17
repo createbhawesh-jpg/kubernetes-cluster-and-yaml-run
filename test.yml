@@ -1,0 +1,16 @@
+ apiVersion: v1
+ kind: Pod
+ metadata: 
+   name: maskapod
+ spec: 
+   containers: 
+   - name: pod-nginx
+     image: nginx
+  
+   - name: pod-firefox
+     image: lscr.io/linuxserver/firefox:latest  
+
+   - name: pod-prometheus
+     image: prom/prometheus
+   - name: pod-jenkins
+     image: jenkins/jenkins  
